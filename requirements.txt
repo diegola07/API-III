@@ -1,0 +1,7 @@
+treamlit
+requests
+pandas
+matplotlib
+seaborn
+pyttsx3
+python-dotenv
